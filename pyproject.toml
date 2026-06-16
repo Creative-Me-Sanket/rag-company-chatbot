@@ -1,0 +1,13 @@
+[project]
+name = "rag-company-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "ollama>=0.6.2",
+    "pymupdf>=1.27.2.3",
+    "pypdf>=6.13.2",
+    "sentence-transformers>=5.5.1",
+]
